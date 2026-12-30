@@ -142,6 +142,65 @@ function App() {
           </div>
         </section>
       </main>
+
+      <footer className="site-footer">
+        <div className="footer-top">
+          <p>Bid on your next remarkable collectible with Artivo.</p>
+          <div className="footer-actions">
+            <button className="footer-login" type="button">Log in</button>
+            <button className="footer-join" type="button">Join</button>
+          </div>
+        </div>
+
+        <div className="footer-links">
+          <div className="footer-column">
+            <h2>Company</h2>
+            <a href="#">About Artivo</a>
+            <a href="#how-it-works">How It Works</a>
+            <a href="#auctions">Live Auctions</a>
+            <a href="#">Project Reviews</a>
+          </div>
+
+          <div className="footer-column">
+            <h2>Bidding</h2>
+            <a href="#auctions">Browse Auctions</a>
+            <a href="#how-it-works">Bid Safely</a>
+            <a href="#">Auction Calendar</a>
+            <a href="#">Auction Results</a>
+          </div>
+
+          <div className="footer-column">
+            <h2>Selling</h2>
+            <a href="#">Seller Sign-In</a>
+            <a href="#">Why Sell</a>
+            <a href="#">Become a Seller</a>
+            <a href="#">Seller Resource Center</a>
+            <a href="#">Consign an Item</a>
+          </div>
+
+          <div className="footer-column">
+            <h2>Help Center</h2>
+            <a href="#">Get Help</a>
+            <a href="#">Send Feedback</a>
+          </div>
+
+          <div className="footer-column footer-connect">
+            <h2>FPT University</h2>
+            <p>Cần Thơ Campus</p>
+            <address>
+              600 Nguyễn Văn Cừ (nối dài),<br />
+              An Bình, Cần Thơ
+            </address>
+            <a className="footer-phone" href="tel:+842927303636">(0292) 730 3636</a>
+            
+          </div>
+        </div>
+
+        <div className="footer-bottom">
+          <p>© 2026 Artivo. All Rights Reserved.</p>
+          
+        </div>
+      </footer>
     </div>
   )
 }
